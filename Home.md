@@ -2,6 +2,7 @@ Welcome to the Super_Employee wiki!
 我将在这里为您提供使用教程及说明  
 ### 程序部署
 
+[如何运行程序](https://github.com/JasonYANG170/Super_Employee/wiki/%E7%A8%8B%E5%BA%8F%E9%83%A8%E7%BD%B2)
 ***
 
 ### 基础配置
