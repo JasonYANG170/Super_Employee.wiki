@@ -1,8 +1,8 @@
 Welcome to the Super_Employee wiki!  
 我将在这里为您提供使用教程及说明  
 ### 声明
-本程序完全开源，遵循开源协议GPL3.0开源协议，严禁商业获利  
-本程序旨在帮助应届毕业生及实习生提供广阔的职业投递需求，帮助提高就业率  
+本程序完全开源，遵循GPL3.0开源协议，严禁商业获利  
+本程序旨在帮助应届毕业生及实习生等求职者提供广阔的投递需求，帮助提高就业率  
 本程序源码公开，透明不会收集您的任何个人信息，并有助于您减少平台获取您的隐私  
 ### 程序部署
 
@@ -17,8 +17,10 @@ Welcome to the Super_Employee wiki!
 ### 平台配置
 
 [如何启用实习僧平台](https://github.com/JasonYANG170/Super_Employee/wiki/%E5%90%AF%E7%94%A8%E5%AE%9E%E4%B9%A0%E5%83%A7%E5%B9%B3%E5%8F%B0%E6%94%AF%E6%8C%81)  
+
 [如何启用翼展翅平台](https://github.com/JasonYANG170/Super_Employee/wiki/%E5%90%AF%E7%94%A8%E6%98%93%E5%B1%95%E7%BF%85%E5%B9%B3%E5%8F%B0%E6%94%AF%E6%8C%81)
 
+[如何启用Boss直聘平台](https://github.com/JasonYANG170/Super_Employee/wiki/%E5%90%AF%E7%94%A8Boss%E7%9B%B4%E8%81%98%E5%B9%B3%E5%8F%B0%E6%94%AF%E6%8C%81)
 ### 改进与建议
 
 本项目投递功能没有进行详细测试，可能存在Bug，如您在使用时遇到问题请在Issues向我提出。  
